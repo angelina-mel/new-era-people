@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+Armenian:wght@400;700&family=Noto+Sans+Armenian:wght@300;400;700&display=swap');
+
+@theme {
+  --font-serif: 'Noto Serif Armenian', serif;
+  --font-sans: 'Noto Sans Armenian', sans-serif;
+
+  --color-rich-black: #0a0a0a;
+  --color-gold-start: #fde68a;
+  /* amber-200 */
+  --color-gold-mid: #facc15;
+  /* yellow-400 */
+  --color-gold-end: #d97706;
+  /* amber-600 */
+}
+
+:root {
+  background-color: var(--color-rich-black);
+  color: #e5e5e5;
+  font-family: var(--font-sans);
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+  background-color: var(--color-rich-black);
+}
+
+/* Utilities */
+.text-gradient-gold {
+  background: linear-gradient(to right, var(--color-gold-start), var(--color-gold-mid), var(--color-gold-end));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+  border-radius: 1rem;
+  /* rounded-2xl */
+}
+
+/* Scrollbar (optional but nice for dark themes) */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
